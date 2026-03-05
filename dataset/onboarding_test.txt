@@ -1,0 +1,4 @@
+This is Alpha Fire Services.
+Business hours are Monday to Friday 8am to 6pm EST.
+Emergency calls must be transferred immediately.
+If transfer fails after 45 seconds notify dispatch.

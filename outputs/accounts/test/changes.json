@@ -1,0 +1,50 @@
+[
+    {
+        "field": "business_hours",
+        "old": {
+            "days": "Mentioned but not structured",
+            "start": "9am",
+            "end": "5pm",
+            "timezone": "EST"
+        },
+        "new": {
+            "days": "Mentioned but not structured",
+            "start": "8am",
+            "end": "6pm",
+            "timezone": "EST"
+        },
+        "reason": "Updated during onboarding"
+    },
+    {
+        "field": "call_transfer_rules",
+        "old": {
+            "timeout_seconds": 60,
+            "retry": null,
+            "failure_message": "Notify dispatch if transfer fails"
+        },
+        "new": {
+            "timeout_seconds": 45,
+            "retry": null,
+            "failure_message": "Notify dispatch if transfer fails"
+        },
+        "reason": "Updated during onboarding"
+    },
+    {
+        "field": "questions_or_unknowns",
+        "old": [
+            "Emergency routing order not defined",
+            "Transfer retry rule not specified",
+            "Office address not specified",
+            "Non-emergency routing rules not defined"
+        ],
+        "new": [
+            "Services supported not clearly defined",
+            "Emergency routing order not defined",
+            "Transfer retry rule not specified",
+            "Integration constraints not specified",
+            "Office address not specified",
+            "Non-emergency routing rules not defined"
+        ],
+        "reason": "Updated during onboarding"
+    }
+]

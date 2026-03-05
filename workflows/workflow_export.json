@@ -1,0 +1,37 @@
+{
+  "orchestrator": "Python-based local pipeline (zero-cost)",
+  "pipeline_A_demo_to_v1": {
+    "trigger": "New demo transcript file detected in /dataset",
+    "steps": [
+      "Read transcript",
+      "Extract structured account memo (v1)",
+      "Validate missing fields and populate questions_or_unknowns",
+      "Store account_memo.json in /outputs/accounts/<account_id>/v1/",
+      "Generate agent_spec.json (v1)",
+      "Log completion"
+    ],
+    "idempotency": "Existing v1 folder is safely overwritten without affecting other versions"
+  },
+  "pipeline_B_onboarding_to_v2": {
+    "trigger": "New onboarding transcript file detected in /dataset",
+    "steps": [
+      "Load existing v1 account_memo.json",
+      "Extract updated structured fields from onboarding transcript",
+      "Compare old vs new values",
+      "Apply field-level patch",
+      "Generate changes.json changelog",
+      "Store updated account_memo.json in /v2/",
+      "Generate agent_spec.json (v2)"
+    ],
+    "conflict_handling": "Only fields explicitly present in onboarding are updated",
+    "version_control": "v1 remains unchanged; v2 stored separately"
+  },
+  "batch_processing": {
+    "method": "run_pipeline.py loops through dataset folder",
+    "supports_multiple_accounts": true
+  },
+  "logging": {
+    "change_tracking": "All field updates are written to changes.json",
+    "metrics": "metrics.py provides summary statistics"
+  }
+}

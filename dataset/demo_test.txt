@@ -1,0 +1,6 @@
+This is Alpha Fire Services.
+We operate Monday to Friday 9am to 5pm EST.
+We handle sprinkler and fire alarm systems.
+Emergency calls should be transferred immediately.
+If transfer fails after 60 seconds notify dispatch.
+Never create sprinkler jobs in ServiceTrade.

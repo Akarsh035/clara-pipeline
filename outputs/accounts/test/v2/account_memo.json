@@ -1,0 +1,42 @@
+{
+    "account_id": "test",
+    "company_name": "alpha",
+    "business_hours": {
+        "days": "Mentioned but not structured",
+        "start": "8am",
+        "end": "6pm",
+        "timezone": "EST"
+    },
+    "office_address": null,
+    "services_supported": [
+        "sprinkler",
+        "fire alarm"
+    ],
+    "emergency_definition": [
+        "Any caller stating emergency"
+    ],
+    "emergency_routing_rules": {
+        "order": [],
+        "fallback": null
+    },
+    "non_emergency_routing_rules": {},
+    "call_transfer_rules": {
+        "timeout_seconds": 45,
+        "retry": null,
+        "failure_message": "Notify dispatch if transfer fails"
+    },
+    "integration_constraints": [
+        "Certain jobs must not be created (details need clarification)"
+    ],
+    "after_hours_flow_summary": "After hours: greet caller, confirm whether it is an emergency. If emergency collect name, phone number, and address immediately, attempt transfer, if transfer fails assure urgent follow-up. If non-emergency collect details and confirm follow-up during business hours, then close.",
+    "office_hours_flow_summary": "During business hours: greet caller, ask purpose, collect name and callback number, transfer according to routing rules, if transfer fails apologize and notify dispatch, ask if anything else is needed, then close.",
+    "questions_or_unknowns": [
+        "Services supported not clearly defined",
+        "Emergency routing order not defined",
+        "Transfer retry rule not specified",
+        "Integration constraints not specified",
+        "Office address not specified",
+        "Non-emergency routing rules not defined"
+    ],
+    "notes": ""
+}
